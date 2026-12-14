@@ -22,9 +22,9 @@ the game's accessibility settings. There are four options:
 
 ## Compatible resource packs
 
-|          | Language                             | Pack Author                             |
-|----------|--------------------------------------|-----------------------------------------|
-| Japanese | https://github.com/keve1227/furigana | [keve1227](https://github.com/keve1227) |
+| Language| Pack                               | Pack Author                               |
+|----------|----------------------------------------|-------------------------------------------|
+| Japanese | https://github.com/MerzouuuGH/furigane | [Merzouuu](https://github.com/MerzouuuGH) |
 
 ## Creating your own resource pack
 
